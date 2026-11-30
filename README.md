@@ -45,7 +45,7 @@ Belgelerin çoğunda konu anlatımı, kendi çizilmiş şemalar ve akış diyagr
 ## Özgünlük ve gizlilik notları
 
 - **Kurum bilgisi yoktur.** Notlarda hiçbir üniversite, fakülte, bölüm, kurum ya da kuruluş adı, logosu, adresi, ders kodu veya sistemine dair bilgi bulunmaz.
-- **Kişi bilgisi yoktur.** Hiçbir öğretim elemanının veya öğrencinin adı, iletişim bilgisi ya da kişisel verisi paylaşılmaz. Örneklerdeki kişi adları genel ve kurgusaldır. Belgelerin üst verileri (yazar vb.) temizlenmiştir.
+- **Kişi bilgisi yoktur.** Hiçbir öğretim elemanının veya öğrencinin adı, iletişim bilgisi ya da kişisel verisi paylaşılmaz. Örneklerdeki kişi adları genel ve kurgusaldır.
 - **Başkasına ait belge dağıtılmaz.** Depoda hiçbir kişiye veya kuruma ait ders sunumu, kitap, PDF ya da başka bir belgenin kopyası yer almaz. Ders kitapları yalnızca künye bilgileriyle anılır.
 - **Özgün hazırlık.** Tüm metinler, sayfa tasarımları, şemalar, tablolar ve alıştırmalar bu depo için **sıfırdan, özgün olarak** hazırlanmıştır. Konular kendi cümlelerle yeniden anlatılmış ve sadeleştirilmiştir.
 - **Atıf ve lisanslar.** Bir bilgi, kısa alıntı ya da görsel dış bir kaynaktan alındığında metin içinde **[n]** biçiminde atıf yapılır ve belgenin sonundaki **Kaynakça** sayfasında kaynak gösterilir. Dış görseller yalnızca özgür lisanslı kaynaklardan (ör. Wikimedia Commons) alınmıştır; yazarları, lisansları ve bağlantıları Kaynakça'da belirtilmiştir.
@@ -58,7 +58,7 @@ Bu lisansa göre:
 
 - ✅ Notları **paylaşabilir, çoğaltabilir ve uyarlayabilirsiniz**.
 - 📝 Kaynak göstermeniz (**atıf**) gerekir.
-- 🚫 Notları **ticari amaçla** kullanamazsınız (ör. satış).
+- 🚫 Notları **ticari amaçla** kullanamazsınız.
 - 🔁 Uyarlamalarınızı **aynı lisansla** paylaşmalısınız.
 
 > **İstisna:** Belgelerde kullanılan dış kaynaklı görseller bu lisansın kapsamında değildir. Her görsel, Kaynakça'da belirtilen **kendi lisansına** (ör. CC BY-SA, Kamu Malı) tabidir.
