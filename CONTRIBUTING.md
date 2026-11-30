@@ -42,7 +42,6 @@ Bilimsel Devrim konusunu (Kopernik, Kepler, Galileo) anlatan 6. ders notu.
 
 - [x] İçerik özgün; başkasına ait belge kopyası yok.
 - [x] Kurum veya kişi bilgisi yok.
-- [x] Üst veriler temizlendi.
 - [x] Kaynaklar [n] ile atıflandı ve Kaynakça'ya eklendi.
 - [x] Görseller özgür lisanslı.
 - [x] Dosya doğru klasörde ve doğru adlandırıldı.
@@ -54,7 +53,7 @@ Bilimsel Devrim konusunu (Kopernik, Kepler, Galileo) anlatan 6. ders notu.
 Katkıların kabul edilmesi için şu kurallara uyulmalıdır:
 
 - **Özgünlük:** İçerik kendi cümlelerinizle hazırlanmalı. Öğretim elemanlarına ait sunumlar, ders kitapları, PDF'ler veya başka kişilerin notları **olduğu gibi eklenmez**.
-- **Gizlilik:** Üniversite, fakülte, bölüm adı, logo, ders kodu, öğretim elemanı ya da öğrenci adı, e-posta gibi bilgiler yer almaz. Örneklerde genel, kurgusal adlar kullanın. Dosyanın yazar bilgisini (üst veri) silin.
+- **Gizlilik:** Üniversite, fakülte, bölüm adı, logo, ders kodu, öğretim elemanı ya da öğrenci adı, e-posta gibi bilgiler yer almaz. Örneklerde genel, kurgusal adlar kullanın.
 - **Atıf:** Dış bir kaynaktan bilgi, kısa alıntı ya da görsel kullanıyorsanız metinde **[n]** ile atıf yapın ve belgenin sonuna bir **Kaynakça** sayfası ekleyin (yazar, lisans, bağlantı).
 - **Görseller:** Yalnızca özgür lisanslı görseller (ör. Wikimedia Commons) ya da kendi çizdiğiniz şemalar kullanılır.
 - **Doğruluk:** Bir hatayı düzeltiyorsanız belgede kısa bir **“Düzeltme”** notuyla neyin neden değiştiğini belirtin.
