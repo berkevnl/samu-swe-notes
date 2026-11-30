@@ -65,4 +65,5 @@ Bu lisansa göre:
 
 ## Katkı ve geri bildirim
 
-Bir hata ya da eksik fark ederseniz bir **issue** açabilirsiniz. Hatalı bilgiyi, belgeyi ve mümkünse doğru kaynağı belirtmeniz yeterlidir.
+- **Yeni not, kaynak veya belge eklemek** için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasındaki kurallara göre bir **Pull Request** açabilirsiniz. PR açıklaması yıl, dönem, ders ve dosya bilgilerini içeren bir taslakla otomatik olarak doldurulur.
+- **Bir hata bulursanız** bir **issue** açabilirsiniz. Hatalı belgeyi, sayfa/slayt numarasını, hatanın doğrusunu ve mümkünse bir kaynak belirtmeniz yeterlidir.
