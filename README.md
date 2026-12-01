@@ -2,6 +2,9 @@
 
 Yazılım mühendisliği lisans eğitimi boyunca alınan derslere ait, öğrenci dostu olacak şekilde yeniden hazırlanmış **ders notları, sunumlar ve alıştırmalar** arşivi.
 
+> ⭐ **Bu notlar işinize yaradıysa depoyu yıldızlamayı unutmayın!**
+> Her ders saatlerce süren bir emekle yeniden düzenlendi: içerik sadeleştirildi, şemalar sıfırdan çizildi, kod örnekleri tek tek çalıştırılarak doğrulandı. Vereceğiniz bir yıldız hem bu emeğe saygı göstergesi hem de notları güncel tutmaya devam etmek için en güzel motivasyon olur. Teşekkürler! 🙏
+
 ## Amaç
 
 - Derslerde işlenen konuları **sade, anlaşılır ve görsel** bir biçimde bir araya getirmek.
