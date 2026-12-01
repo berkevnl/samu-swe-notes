@@ -16,20 +16,20 @@ Notlar yıl ve döneme göre klasörlenmiştir. Her ders kendi klasöründedir.
 year-1/
 ├── fall/
 │   ├── algorithm-design/                       Algoritma Tasarımı (Lesson 1–11, Examples)
-│   ├── calculus-1/                             Calculus I (el yazısı notlar)
+│   ├── calculus-1/                             Kalkülüs I (el yazısı notlar)
 │   ├── introduction-to-cs/                     Bilgisayar Bilimlerine Giriş (Office, Excel, VBA)
-│   └── physics-1/                              Physics I (el yazısı notlar, örnekler, formüller, vektörler)
+│   └── physics-1/                              Fizik I (el yazısı notlar, örnekler, formüller, vektörler)
 └── spring/
-    ├── calculus-2/                             Calculus II (el yazısı notlar, özetler, türev notları)
+    ├── calculus-2/                             Kalkülüs II (el yazısı notlar, özetler, türev notları)
     ├── computer-architecture-and-organization/ Bilgisayar Mimarisi ve Organizasyonu (Lesson 1–12, MIPS)
     ├── introduction-to-programming-2/          Programlamaya Giriş II — Python (PDFs, Presentations)
-    ├── physics-2/                              Physics II (el yazısı notlar, formüller)
+    ├── physics-2/                              Fizik II (el yazısı notlar, formüller)
     └── social-issues-in-engineering/           Mühendislikte Sosyal Konular (Summary)
 year-2/
 └── fall/
-    ├── academic-english-1/                     Academic English I (dilbilgisi, kelime listesi, e-posta yazımı)
+    ├── academic-english-1/                     Akademik İngilizce I (dilbilgisi, kelime listesi, e-posta yazımı)
     ├── digital-image-processing/               Sayısal Görüntü İşleme — Python & OpenCV (Lesson 1–12)
-    └── nature-of-science-and-critical-thinking/ Bilimin Doğası ve Eleştirel Düşünme (Lesson 1–5, Summary)
+    └── nature-of-science-and-critical-thinking/ Bilimin Doğası ve Eleştirel Düşünce (Lesson 1–5, Summary)
 ```
 
 | Biçim | Kullanım |
