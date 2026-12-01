@@ -22,6 +22,7 @@ year-1/
 └── spring/
     ├── calculus-2/                             Kalkülüs II (el yazısı notlar, özetler, türev notları)
     ├── computer-architecture-and-organization/ Bilgisayar Mimarisi ve Organizasyonu (Lesson 1–12, MIPS)
+    ├── discrete-mathematics/                   Ayrık Matematik (el yazısı notlar, özetler)
     ├── introduction-to-programming-2/          Programlamaya Giriş II — Python (PDFs, Presentations)
     ├── physics-2/                              Fizik II (el yazısı notlar, formüller)
     └── social-issues-in-engineering/           Mühendislikte Sosyal Konular (Summary)
