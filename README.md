@@ -20,6 +20,7 @@ year-1/
 │   ├── introduction-to-cs/                     Bilgisayar Bilimlerine Giriş (Office, Excel, VBA)
 │   └── physics-1/                              Physics I (el yazısı notlar, örnekler, formüller, vektörler)
 └── spring/
+    ├── calculus-2/                             Calculus II (el yazısı notlar, özetler, türev notları)
     ├── computer-architecture-and-organization/ Bilgisayar Mimarisi ve Organizasyonu (Lesson 1–12, MIPS)
     ├── introduction-to-programming-2/          Programlamaya Giriş II — Python (PDFs, Presentations)
     └── social-issues-in-engineering/           Mühendislikte Sosyal Konular (Summary)
