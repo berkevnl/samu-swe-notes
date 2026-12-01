@@ -24,6 +24,7 @@ year-1/
 year-2/
 └── fall/
     ├── academic-english-1/                     Academic English I (dilbilgisi, kelime listesi, e-posta yazımı)
+    ├── digital-image-processing/               Sayısal Görüntü İşleme — Python & OpenCV (Lesson 1–12)
     └── nature-of-science-and-critical-thinking/ Bilimin Doğası ve Eleştirel Düşünme (Lesson 1–5, Summary)
 ```
 
