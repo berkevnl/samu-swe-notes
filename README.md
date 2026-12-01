@@ -16,6 +16,7 @@ Notlar yıl ve döneme göre klasörlenmiştir. Her ders kendi klasöründedir.
 year-1/
 ├── fall/
 │   ├── algorithm-design/                       Algoritma Tasarımı (Lesson 1–11, Examples)
+│   ├── calculus-1/                             Calculus I (el yazısı notlar)
 │   └── introduction-to-cs/                     Bilgisayar Bilimlerine Giriş (Office, Excel, VBA)
 └── spring/
     ├── computer-architecture-and-organization/ Bilgisayar Mimarisi ve Organizasyonu (Lesson 1–12, MIPS)
