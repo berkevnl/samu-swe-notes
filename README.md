@@ -33,6 +33,7 @@ year-2/
 └── fall/
     ├── academic-english-1/                     Akademik İngilizce I (dilbilgisi, kelime listesi, e-posta yazımı)
     ├── digital-image-processing/               Sayısal Görüntü İşleme — Python & OpenCV (Lesson 1–12)
+    ├── linear-algebra/                         Lineer Cebir (el yazısı notlar)
     ├── nature-of-science-and-critical-thinking/ Bilimin Doğası ve Eleştirel Düşünce (Lesson 1–5, Summary)
     └── object-oriented-programming/            Nesne Yönelimli Programlama — C# (Lesson 1–14)
 ```
