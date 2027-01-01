@@ -22,6 +22,7 @@ year-1/
 │   ├── calculus-1/                             Kalkülüs I (el yazısı notlar)
 │   ├── introduction-to-cs/                     Bilgisayar Bilimlerine Giriş (Office, Excel, VBA)
 │   └── physics-1/                              Fizik I (el yazısı notlar, örnekler, formüller, vektörler)
+    └── introduction-to-swe/                    Yazılım Mühendisliğine Giriş (PDFs)
 └── spring/
     ├── calculus-2/                             Kalkülüs II (el yazısı notlar, özetler, türev notları)
     ├── computer-architecture-and-organization/ Bilgisayar Mimarisi ve Organizasyonu (Lesson 1–12, MIPS)
