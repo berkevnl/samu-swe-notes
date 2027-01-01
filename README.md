@@ -18,26 +18,26 @@ Notlar yıl ve döneme göre klasörlenmiştir. Her ders kendi klasöründedir.
 ```
 year-1/
 ├── fall/
-│   ├── algorithm-design/                        Algoritma Tasarımı (Lesson 1–11, Examples)
-│   ├── calculus-1/                              Kalkülüs I (el yazısı notlar)
-│   ├── introduction-to-cs/                      Bilgisayar Bilimlerine Giriş (Office, Excel, VBA)
-│   └── physics-1/                               Fizik I (el yazısı notlar, örnekler, formüller, vektörler)
-    └── introduction-to-swe/                     Yazılım Mühendisliğine Giriş (PDFs)
+│   ├── algorithm-design/                        Algoritma Tasarımı
+│   ├── mathematics-1/                           Matematik I
+│   ├── introduction-to-cs/                      Bilgisayar Bilimlerine Giriş
+│   └── physics-1/                               Fizik I
+    └── introduction-to-swe/                     Yazılım Mühendisliğine Giriş
 └── spring/
-    ├── calculus-2/                              Kalkülüs II (el yazısı notlar, özetler, türev notları)
-    ├── computer-architecture-and-organization/  Bilgisayar Mimarisi ve Organizasyonu (Lesson 1–12, MIPS)
-    ├── discrete-mathematics/                    Ayrık Matematik (el yazısı notlar, özetler)
-    ├── introduction-to-programming-2/           Programlamaya Giriş II — Python (PDFs, Presentations)
-    ├── physics-2/                               Fizik II (el yazısı notlar, formüller)
-    └── social-issues-in-engineering/            Mühendislikte Sosyal Konular (Summary)
+    ├── mathematics-2/                           Matematik II
+    ├── computer-architecture-and-organization/  Bilgisayar Mimarisi ve Organizasyonu
+    ├── discrete-mathematics/                    Ayrık Matematik
+    ├── introduction-to-programming-2/           Programlamaya Giriş II
+    ├── physics-2/                               Fizik II
+    └── social-issues-in-engineering/            Mühendislikte Sosyal Konular
 year-2/
 └── fall/
-    ├── academic-english-1/                      Akademik İngilizce I (dilbilgisi, kelime listesi, e-posta yazımı)
-    ├── digital-image-processing/                Sayısal Görüntü İşleme — Python & OpenCV (Lesson 1–12)
-    ├── linear-algebra/                          Lineer Cebir (el yazısı notlar)
-    ├── nature-of-science-and-critical-thinking/ Bilimin Doğası ve Eleştirel Düşünce (Lesson 1–5, Summary)
-    └── object-oriented-programming/             Nesne Yönelimli Programlama — C# (Lesson 1–14)
-    └── software-design-and-modeling/            Yazılım Tasarımı ve Modelleme (PDFs)
+    ├── academic-english-1/                      Akademik İngilizce I 
+    ├── digital-image-processing/                Sayısal Görüntü İşleme 
+    ├── linear-algebra/                          Lineer Cebir
+    ├── nature-of-science-and-critical-thinking/ Bilimin Doğası ve Eleştirel Düşünce 
+    └── object-oriented-programming/             Nesne Yönelimli Programlama 
+    └── software-design-and-modeling/            Yazılım Tasarımı ve Modelleme
 ```
 
 | Biçim | Kullanım |
